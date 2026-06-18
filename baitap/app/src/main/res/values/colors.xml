@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Minimalist Palette (Green Theme) -->
+    <color name="primary">#349A69</color>
+    <color name="primary_variant">#287D54</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F8F9FA</color>
+
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="text_hint">#ADB5BD</color>
+
+    <color name="border">#E9ECEF</color>
+    <color name="error">#DC3545</color>
+    <color name="success">#349A69</color>
+
+    <!-- Neutral colors -->
+    <color name="gray_100">#F8F9FA</color>
+    <color name="gray_200">#E9ECEF</color>
+    <color name="gray_300">#DEE2E6</color>
+    <color name="gray_700">#495057</color>
+
+    <!-- Neon/Dark Theme Colors -->
+    <color name="neon_blue">#00F2FF</color>
+    <color name="neon_blue_glow">#4D00F2FF</color>
+    <color name="bg_dark">#0A0B10</color>
+    <color name="neon_mint">#00FFA3</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_white">#1AFFFFFF</color>
+</resources>

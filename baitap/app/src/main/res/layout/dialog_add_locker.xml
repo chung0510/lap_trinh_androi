@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/edtLockerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mã tủ (VD: HN001)"
+        android:inputType="text"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Địa chỉ"
+        android:inputType="text"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtTotalSlots"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Số ngăn (VD: 8)"
+        android:inputType="number"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtLat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Vĩ độ (latitude)"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtLng"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kinh độ (longitude)"
+        android:inputType="numberDecimal"/>
+
+</LinearLayout>
